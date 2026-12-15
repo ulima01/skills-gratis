@@ -9,6 +9,7 @@ Feitas pela **Fábrica de Reels** ([@fabricadereels01](https://www.instagram.com
 | [carrossel-ia.zip](carrossel-ia.zip) | Carrossel de Instagram: da ideia aos slides 1080x1350 prontos |
 | [legenda-de-post.zip](legenda-de-post.zip) | Legenda que segura antes do "mais", até 5 hashtags e verificação anti-texto-de-IA |
 | [prompts-de-imagem.zip](prompts-de-imagem.zip) | Prompts simples para foto de produto, capa e fundo de post |
+| **Bônus:** [site-seguro.zip](site-seguro.zip) | Checklist de segurança e conformidade antes de publicar um site: privacidade, cookies, LGPD, dados da empresa, acessibilidade e as brechas comuns em sites feitos com IA. Verificador automático incluso. Não substitui advogado. |
 
 ## Como instalar
 1. Clique no arquivo `.zip` da skill e depois em **Download** (ícone de seta).
